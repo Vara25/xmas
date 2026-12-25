@@ -1,0 +1,62 @@
+[
+  {
+    "id": "john-8-12",
+    "reference": "John 8:12",
+    "theme": "Light of the World",
+    "text": "I am the light of the world. Whoever follows me will never walk in darkness, but will have the light of life."
+  },
+  {
+    "id": "matthew-11-28",
+    "reference": "Matthew 11:28",
+    "theme": "Rest for the Weary",
+    "text": "Come to me, all you who labor and are heavily burdened, and I will give you rest."
+  },
+  {
+    "id": "john-14-27",
+    "reference": "John 14:27",
+    "theme": "Peace I Leave With You",
+    "text": "Peace I leave with you. My peace I give to you. Don't let your heart be troubled, neither let it be afraid."
+  },
+  {
+    "id": "matthew-5-14",
+    "reference": "Matthew 5:14",
+    "theme": "You Are the Light",
+    "text": "You are the light of the world. A city located on a hill can't be hidden."
+  },
+  {
+    "id": "john-10-10",
+    "reference": "John 10:10",
+    "theme": "Life Abundantly",
+    "text": "I came that they may have life, and may have it abundantly."
+  },
+  {
+    "id": "john-15-12",
+    "reference": "John 15:12",
+    "theme": "Love One Another",
+    "text": "This is my commandment, that you love one another, even as I have loved you."
+  },
+  {
+    "id": "luke-12-32",
+    "reference": "Luke 12:32",
+    "theme": "The Father's Pleasure",
+    "text": "Don't be afraid, little flock, for it is your Father's good pleasure to give you the kingdom."
+  },
+  {
+    "id": "matthew-11-29-30",
+    "reference": "Matthew 11:29-30",
+    "theme": "Learn From Me",
+    "text": "Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls."
+  },
+  {
+    "id": "john-14-6",
+    "reference": "John 14:6",
+    "theme": "The Way",
+    "text": "I am the way, the truth, and the life. No one comes to the Father except through me."
+  },
+  {
+    "id": "matthew-25-40",
+    "reference": "Matthew 25:40",
+    "theme": "Done to the Least",
+    "text": "Most certainly I tell you, inasmuch as you did it to one of the least of these my brothers, you did it to me."
+  }
+]

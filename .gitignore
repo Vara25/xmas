@@ -1,0 +1,5 @@
+node_modules/
+.next/
+stitch-reference/
+*.log
+next-env.d.ts
