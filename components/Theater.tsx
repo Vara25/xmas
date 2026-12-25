@@ -141,11 +141,11 @@ export default function Theater() {
   };
 
   return (
-    <div className="h-dvh overflow-hidden" style={{ background: SCENE_BG[scene] }}>
+    <div className="md:h-dvh md:overflow-hidden" style={{ background: SCENE_BG[scene] }}>
       <canvas ref={snowCanvas} className="pointer-events-none fixed inset-0 z-40 opacity-50" aria-hidden />
 
       {/* Normal-flow page: header, Santa's sky strip, scene and footer all scroll naturally — nothing sticky or fixed. */}
-      <div ref={scrollRef} className="relative h-full overflow-y-auto no-scrollbar">
+      <div ref={scrollRef} className="relative md:h-full md:overflow-y-auto no-scrollbar [touch-action:pan-y]">
         <header className="relative px-3 sm:px-6 lg:px-10 pt-4">
           <ConfettiDots />
           <div className="relative max-w-6xl mx-auto flex items-start justify-between gap-4">
@@ -171,7 +171,7 @@ export default function Theater() {
             <SantaSleigh />
           </div>
         </div>
-        <div ref={sceneRef} key={scene} className="min-h-full flex flex-col">
+        <div ref={sceneRef} key={scene} className="md:min-h-full flex flex-col">
           {scene === 0 && (
             <section id="prologue" className="relative flex-1 flex flex-col justify-center px-3 sm:px-6 lg:px-10 py-5 overflow-hidden">
               <ConfettiDots />

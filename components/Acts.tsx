@@ -66,7 +66,7 @@ const brownPill = "inline-flex items-center gap-2 rounded-full bg-gradient-to-b 
 
 function Shell({ id, bg, children }: { id: string; bg: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="relative min-h-full flex flex-col justify-center px-3 sm:px-6 lg:px-10 py-5 overflow-hidden" style={{ background: bg }}>
+    <section id={id} className="relative md:min-h-full flex flex-col justify-center px-3 sm:px-6 lg:px-10 py-5 overflow-x-clip" style={{ background: bg }}>
       <ConfettiDots />
       <div className="relative w-full max-w-6xl mx-auto bg-white squircle shadow-theater px-5 sm:px-8 py-6 sm:py-8">{children}</div>
     </section>
@@ -210,23 +210,23 @@ export function PostcardAct({ firstName, fullName, onNavigate }: { firstName: st
           aria-label={`Postcard addressed to ${fullName}. ${flipped ? "Showing letter inside. Tap to flip to cover." : "Tap to flip and read the blessing inside."}`}
           className="block w-full text-left"
         >
-          <div className="postcard-inner relative w-full aspect-[16/10] transition-transform duration-700" style={{ transform: `${flipped ? "rotateY(180deg) " : ""}rotate(-3deg)` }}>
-            <div className="face-front absolute inset-0 squircle bg-gradient-to-br from-cobalt to-[#2151DA] text-white p-7 sm:p-10 shadow-theater overflow-hidden">
-              <p className="font-mono text-[11px] sm:text-xs tracking-[.25em] uppercase text-white/70">Christmas Eve · Dec 25, 2026 ✦</p>
-              <p className="font-display text-3xl sm:text-5xl leading-[1.18] mt-6">
+          <div className="postcard-inner relative w-full min-h-[380px] sm:min-h-0 sm:aspect-[16/10] transition-transform duration-700" style={{ transform: `${flipped ? "rotateY(180deg) " : ""}rotate(-1.5deg)` }}>
+            <div className="face-front absolute inset-0 squircle bg-gradient-to-br from-cobalt to-[#2151DA] text-white p-5 sm:p-10 shadow-theater overflow-y-auto no-scrollbar">
+              <p className="font-mono text-[10px] sm:text-xs tracking-[.22em] uppercase text-white/70">Christmas Eve · Dec 25, 2026 ✦</p>
+              <p className="font-display text-[22px] sm:text-4xl lg:text-5xl leading-snug sm:leading-[1.18] mt-4 sm:mt-6">
                 “Dear <span className="text-gold">{firstName}</span>, beneath the North Star on this Christmas Eve, may the joy of Jesus’ birth fill your heart with peace, love, and Merry Christmas wonder.”
               </p>
-              <p className="absolute bottom-6 right-8 font-semibold text-white/75 text-sm">Tap to flip to cover ↻</p>
-              <span className="absolute top-6 right-8 text-gold text-2xl" aria-hidden>★</span>
+              <p className="mt-5 text-right font-semibold text-white/75 text-sm">Tap to flip to cover ↻</p>
+              <span className="absolute top-5 right-6 text-gold text-xl sm:text-2xl" aria-hidden>★</span>
             </div>
-            <div className="face-back absolute inset-0 squircle bg-white p-7 sm:p-10 shadow-theater border-2 border-dashed border-cobalt/25 overflow-hidden">
-              <p className="font-mono text-[11px] sm:text-xs tracking-[.25em] uppercase text-tangerine-deep">North Pole Express ✓ · Christmas Eve Delivery</p>
-              <p className="font-display text-3xl mt-5 text-cobalt-deep">Addressed to {fullName}</p>
-              <p className="mt-3 text-cobalt-deep/75 leading-relaxed font-medium">
+            <div className="face-back absolute inset-0 squircle bg-white p-5 sm:p-10 shadow-theater border-2 border-dashed border-cobalt/25 overflow-y-auto no-scrollbar">
+              <p className="font-mono text-[10px] sm:text-xs tracking-[.22em] uppercase text-tangerine-deep">North Pole Express ✓ · Christmas Eve Delivery</p>
+              <p className="font-display text-2xl sm:text-3xl mt-4 sm:mt-5 text-cobalt-deep">Addressed to {fullName}</p>
+              <p className="mt-3 text-sm sm:text-base text-cobalt-deep/75 leading-relaxed font-medium">
                 Dear {firstName} — postmarked under Bethlehem’s star and carried all night just for you. May your holidays glow with kindness and magic, your table be full, and your heart stamped with love.
               </p>
-              <p className="mt-4 font-display text-xl text-ruby">— With warmth from the Winter Theater ❄</p>
-              <span className="absolute top-6 right-8 text-4xl -rotate-12" aria-hidden>✉️</span>
+              <p className="mt-4 font-display text-lg sm:text-xl text-ruby">— With warmth from the Winter Theater ❄</p>
+              <span className="absolute top-5 right-6 text-3xl sm:text-4xl -rotate-12" aria-hidden>✉️</span>
             </div>
           </div>
         </button>
@@ -277,7 +277,7 @@ export function LanternAct({ firstName, onNavigate }: { firstName: string } & Na
   }, [launched, lanterns]);
 
   return (
-    <section id="act-4" className="relative min-h-full flex flex-col justify-center px-3 sm:px-6 lg:px-10 py-5 overflow-hidden" style={{ background: "linear-gradient(160deg,#FFF3D6 0%,#FAF8FF 55%,#FFE9D6 100%)" }}>
+    <section id="act-4" className="relative md:min-h-full flex flex-col justify-center px-3 sm:px-6 lg:px-10 py-5 overflow-x-clip" style={{ background: "linear-gradient(160deg,#FFF3D6 0%,#FAF8FF 55%,#FFE9D6 100%)" }}>
       <ConfettiDots />
       <div data-enter className="relative max-w-6xl mx-auto squircle overflow-hidden bg-gradient-to-b from-[#2151DA] to-cobalt text-white shadow-theater px-5 sm:px-10 pt-12 pb-10 text-center">
         <div className="flex justify-center gap-6 sm:gap-10 mb-8" aria-hidden>
